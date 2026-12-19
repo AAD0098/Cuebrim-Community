@@ -75,3 +75,11 @@ test('the practice window fits a small secondary display', () => {
   const area = { x:-640, y:0, width:640, height:480 }
   assert.deepEqual(fitWindowToWorkArea({x:50,y:-10,width:1100,height:760},area),area)
 })
+
+test('a window past the bottom-right edge moves into the work area without resizing', () => {
+  const area = { x:100, y:50, width:1200, height:800 }
+  const requested = { x:950, y:600, width:800, height:600 }
+  assert.deepEqual(fitWindowToWorkArea(requested, area), {
+    x:500, y:250, width:800, height:600
+  })
+})
