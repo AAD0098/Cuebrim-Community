@@ -30,6 +30,19 @@ Setup downloads the public npm dependencies and Electron runtime. Practice requi
 | Shortest qualifying window | Sliding window | Exact targets, repeated shrinking and impossible targets |
 | Fewest train rides | Breadth-first search | Directed edges, cycles, duplicate routes and unreachable stations |
 
+### Try one: Fewest train rides
+
+The one-way routes are `D→A, B→D, A→B`. Before revealing the answer, predict the fewest rides from A to D and write down which route you expect to take.
+
+<details>
+<summary>Reveal the answer</summary>
+
+It takes **two rides**: take `A→B`, then `B→D`. The arrow `D→A` goes from D to A, so you cannot reverse it to get a one-ride trip from A to D.
+
+In your notes: If you predicted one ride, which arrow did you read backwards?
+
+</details>
+
 The timer runs across the whole practice session. Choose **Save notes** or press **Ctrl+S** to save changes for all drills. Changing drills keeps edits in memory. Closing the app resets the timer.
 
 ## Local data
