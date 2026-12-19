@@ -16,6 +16,8 @@ npm start
 
 ## Find the relevant files
 
+For Windows audio reports, follow the [microphone checklist](docs/microphone-checks.md). The in-app check is still pending.
+
 | Area | Files | Check before submitting |
 | --- | --- | --- |
 | Exercises | [src/drills.ts](src/drills.ts) | Check each expected answer by hand. |
